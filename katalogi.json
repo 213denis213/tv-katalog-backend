@@ -82,7 +82,7 @@
             {
                 "trgovina": "LIDL",
                 "naslov": "LIDL katalog - November 2026",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/m2/si/c6c41d41933b82ae2ffefb10e89d2ae8b0c42f499ee09388196e41adb70664c0/0.jpg",
                     "https://priserocdn.com/m2/si/c6c41d41933b82ae2ffefb10e89d2ae8b0c42f499ee09388196e41adb70664c0/1.jpg",
@@ -105,7 +105,7 @@
             {
                 "trgovina": "LIDL",
                 "naslov": "LIDL katalog - November 2026",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/m2/si/2d24a0312c301d1d609912fb6fdc4f51fcf632d5d007a3290874c5d276e78b52/0.jpg",
                     "https://priserocdn.com/m2/si/2d24a0312c301d1d609912fb6fdc4f51fcf632d5d007a3290874c5d276e78b52/1.jpg",
@@ -156,7 +156,7 @@
             {
                 "trgovina": "Spar",
                 "naslov": "Spar katalog Isana",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/k2/si/650ebed2f6e7e6eda885e2c3fee29e666f86e697f9a1e0a36e1ef6913f8e3968/0.jpg",
                     "https://priserocdn.com/k2/si/650ebed2f6e7e6eda885e2c3fee29e666f86e697f9a1e0a36e1ef6913f8e3968/1.jpg",
@@ -213,7 +213,7 @@
             {
                 "trgovina": "SPAR",
                 "naslov": "SPAR katalog - Isana 2026",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/m2/si/97913a8f6bd0de27fbb393099cec1610f202a349b45f1c337acf9b972c5b0dea/0.jpg",
                     "https://priserocdn.com/m2/si/97913a8f6bd0de27fbb393099cec1610f202a349b45f1c337acf9b972c5b0dea/1.jpg",
@@ -315,29 +315,6 @@
             },
             {
                 "trgovina": "EUROSPIN",
-                "naslov": "EUROSPIN katalog - Od četrtka, 3. 12. 2026",
-                "datum": "2026-12-03",
-                "slike": [
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/0.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/1.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/2.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/3.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/4.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/5.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/6.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/7.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/8.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/9.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/10.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/11.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/12.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/13.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/14.jpg",
-                    "https://priserocdn.com/m2/si/c28820f46fde77aae8ff54209f4e75f5fcfc8a1f34e0e6123f77510548160160/15.jpg"
-                ]
-            },
-            {
-                "trgovina": "EUROSPIN",
                 "naslov": "EUROSPIN katalog - Od četrtka, 10. 12. 2026",
                 "datum": "2026-12-10",
                 "slike": [
@@ -362,7 +339,7 @@
             {
                 "trgovina": "Jager",
                 "naslov": "Jager - Katalog savne in masažni bazeni",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/k2/si/468f3a85110d43fe29ccf44e31eac5c23779781466526ee12a29a58272571298/0.jpg",
                     "https://priserocdn.com/k2/si/468f3a85110d43fe29ccf44e31eac5c23779781466526ee12a29a58272571298/1.jpg",
@@ -417,7 +394,7 @@
             {
                 "trgovina": "Jager",
                 "naslov": "Jager - Katalog delovnih oblačil",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/k2/si/4dfaf7e08d1870448bce283d56a21b9acd4cb11e088b51266a030593babb3534/0.jpg",
                     "https://priserocdn.com/k2/si/4dfaf7e08d1870448bce283d56a21b9acd4cb11e088b51266a030593babb3534/1.jpg",
@@ -432,7 +409,7 @@
             {
                 "trgovina": "Tuš",
                 "naslov": "Tuš - Izberi 10 izdelkov invsak dan prihrani",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/k2/si/0791a2df6b8e681b15c61ddc35099273350f24c3d78e310bfa1a2c736cdb30ae/0.jpg",
                     "https://priserocdn.com/k2/si/0791a2df6b8e681b15c61ddc35099273350f24c3d78e310bfa1a2c736cdb30ae/1.jpg",
@@ -494,7 +471,7 @@
             {
                 "trgovina": "Ahac",
                 "naslov": "Ahac katalog",
-                "datum": "2026-12-09",
+                "datum": "2026-12-10",
                 "slike": [
                     "https://priserocdn.com/k2/si/4f57a41a2aeab8364f26eac80f1b9bb3d0b5629def4e95d2f094eec475ea703f/0.jpg",
                     "https://priserocdn.com/k2/si/4f57a41a2aeab8364f26eac80f1b9bb3d0b5629def4e95d2f094eec475ea703f/1.jpg",
